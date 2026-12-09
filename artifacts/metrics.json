@@ -1,0 +1,52 @@
+{
+  "model": "Random forest",
+  "version": "v1.0",
+  "cv_auc": {
+    "Logistic regression": 0.8680110380423601,
+    "Random forest": 0.8797125278852196
+  },
+  "roc_auc": 0.8613834516933059,
+  "accuracy": 0.7987012987012987,
+  "precision": 0.7786885245901639,
+  "recall": 0.6671348314606742,
+  "f1": 0.7186081694402421,
+  "brier": 0.14715343298356662,
+  "confusion_matrix": [
+    [
+      1001,
+      135
+    ],
+    [
+      237,
+      475
+    ]
+  ],
+  "train_rows": 7392,
+  "test_rows": 1848,
+  "conversion_rate": 0.3853896103896104,
+  "missing": {
+    "TotalVisits": 0.014826839826839827,
+    "Total Time Spent on Website": 0.0,
+    "Page Views Per Visit": 0.014826839826839827,
+    "Lead Origin": 0.0,
+    "Lead Source": 0.003896103896103896,
+    "Do Not Email": 0.0,
+    "Do Not Call": 0.0,
+    "Specialization": 0.3658008658008658,
+    "What is your current occupation": 0.2911255411255411,
+    "Country": 0.2663419913419913,
+    "City": 0.3970779220779221
+  },
+  "score_bins": [
+    66,
+    449,
+    372,
+    236,
+    115,
+    140,
+    231,
+    53,
+    135,
+    51
+  ]
+}
